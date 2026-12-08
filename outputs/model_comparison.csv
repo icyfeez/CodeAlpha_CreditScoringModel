@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1-Score,ROC-AUC,CV ROC-AUC (5-fold)
+Logistic Regression,0.75,0.557,0.817,0.662,0.81,0.766
+Decision Tree,0.6,0.396,0.633,0.487,0.631,0.692
+Random Forest,0.79,0.667,0.6,0.632,0.801,0.799
